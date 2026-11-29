@@ -43,7 +43,9 @@ Not sure what's on your plate? Snap a photo with Dietary Insight to flag sugar, 
 #diabetesuk #potatoes #type2diabetes #bloodsugar #healthyeating #fibre #ukfood #dietaryinsight
 
 ## linkedin
-Can you still eat potatoes if you have diabetes? The UK guidance says yes, with a few simple tweaks. Diabetes UK lists potatoes as a starchy carbohydrate, like bread, rice and pasta, and says the total amount of carbohydrate you eat has the biggest effect on blood sugar. The NHS says potatoes are a healthy choice when boiled, baked, mashed or roasted with little fat and no added salt.
+Can you still eat potatoes if you have diabetes? The UK guidance says yes, with a few simple tweaks.
+
+Diabetes UK lists potatoes as a starchy carbohydrate, like bread, rice and pasta, and says the total amount of carbohydrate you eat has the biggest effect on blood sugar. The NHS says potatoes are a healthy choice when boiled, baked, mashed or roasted with little fat and no added salt.
 
 Small changes help: keep the skins on for fibre, go easy on butter and cream, and try cold boiled new potatoes in a salad, a swap Diabetes UK suggests.
 
