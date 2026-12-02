@@ -66,7 +66,7 @@ Fufu, eba and blood sugar: UK portion tips for diabetes, GI and lower-salt soups
 ## community_answer
 Where: r/diabetes_t2, or Quora: "Can I eat fufu or eba if I have diabetes?"
 
-Yes, most UK guidance focuses on the portion rather than cutting it out. Fufu and eba are starchy, so they raise blood sugar like rice or bread. Diabetes UK says the amount of carbohydrate you eat has a bigger effect on blood sugar than GI alone, and that GI doesn't take portion size into account.
+Yes. Diabetes UK even publishes a fufu with chicken pepper soup recipe, so the focus is on the portion rather than cutting it out. Fufu and eba are starchy, so they raise blood sugar like rice or bread. Diabetes UK says the amount of carbohydrate you eat has a bigger effect on blood sugar than GI alone, and that GI doesn't take portion size into account.
 
 For a sense of size, a diabetes leaflet from the Dudley Group NHS Foundation Trust gives half of a fist-sized portion of fufu or plantain as one starchy portion, and says to have only one starchy portion per meal (so fufu or rice, not both).
 

@@ -103,7 +103,7 @@ Tips from the NHS and the Diabetes UK recipe:
 
 - Use a reduced-salt stock cube, as the Diabetes UK pepper soup does.
 - Flavour with herbs and spices, black pepper, garlic, chilli or lemon juice instead of extra salt.
-- Taste the soup before adding any salt at the table.
+- Go easy on salty sauces. The NHS names soy sauce, gravy granules and ketchup as examples that can be high in salt.
 
 If you also cook jollof for parties and family meals, our [jollof rice and diabetes guide](/jollof-rice-diabetes-healthier-swaps/) has more swaps.
 
