@@ -27,7 +27,7 @@ sources:
 
 No. Diabetes UK says there is no such thing as a special diet just for people with type 2 diabetes. The aim is to make healthier choices more often and keep treats occasional and small.
 
-Diabetes UK also advises avoiding foods labelled "diabetic" or "suitable for diabetics". Ordinary, home-cooked meals work well.
+Diabetes UK also advises avoiding foods labelled "diabetic" or "suitable for diabetics". Its dinner ideas below are everyday meals.
 
 ## What dinner ideas does Diabetes UK suggest?
 
@@ -45,7 +45,7 @@ These are the dinner ideas Diabetes UK lists for people with type 2 diabetes. Mo
 
 The optional sides matter. Diabetes UK says a low-carb diet means less than 130g of carbohydrate a day, but stresses that low-carb shouldn't mean no-carb. For many of these meals, you can choose whether to include the starchy side and how much of it to have.
 
-For the starchy part, Diabetes UK suggests high-fibre and wholegrain foods over refined carbs like white bread. That is why brown rice appears in its ideas. Our guides on [rice](/is-rice-bad-for-diabetes/) and [pasta](/is-pasta-good-for-diabetics/) go into more detail.
+For the starchy part, Diabetes UK suggests high-fibre and wholegrain foods over refined carbs like white bread. Our guides on [rice](/is-rice-bad-for-diabetes/) and [pasta](/is-pasta-good-for-diabetics/) go into more detail.
 
 ## How big should my dinner portions be?
 
