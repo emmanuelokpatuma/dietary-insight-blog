@@ -43,7 +43,7 @@ Not sure what's on your plate? Snap a photo with Dietary Insight to flag sugar, 
 #diabetes #dinnerideas #healthydinner #diabetesuk #portioncontrol #eatmoreveg #ukfood #dietaryinsight
 
 ## linkedin
-Dinner is the meal many people find hardest to plan after a long day.
+Dinner can be the hardest meal to plan after a long day.
 
 Diabetes UK says there is no special diet just for people with type 2 diabetes. Its dinner ideas are ordinary meals: roast chicken or baked fish with vegetables, a beef stir-fry, salmon and vegetables, or a chickpea curry with brown rice.
 
