@@ -27,7 +27,7 @@ Salt (sodium) makes your body hold on to water, which raises blood pressure. Blo
 
 The BHF says potassium helps the kidneys pass sodium out in urine, which reduces the fluid in your bloodstream and helps blood vessels relax. It says research suggests eating more potassium can lower the top number of a blood pressure reading by around 5.3mmHg, and the bottom number by around 3.6mmHg, in people with high blood pressure.
 
-That works best alongside eating less salt. Our guide to [how much salt a day](/how-much-salt-a-day-high-blood-pressure/) explains the 6g limit.
+Blood Pressure UK says cutting down on salt also helps keep your kidneys and blood pressure healthy. Our guide to [how much salt a day](/how-much-salt-a-day-high-blood-pressure/) explains the 6g limit.
 
 ## How much potassium do I need a day?
 
@@ -73,7 +73,7 @@ You don't need special products. These steps, drawn from the BHF and Blood Press
 5. **Snack on nuts, seeds or dried apricots.** The BHF uses 30g as a typical portion.
 6. **Cook more from scratch.** The BHF says many ultra-processed foods contain less potassium than fresh or minimally processed foods.
 
-These are the same foods at the heart of the [DASH diet](/dash-diet-uk-high-blood-pressure/), which the BHF describes as a high-potassium diet. Our guide to [foods that can help lower blood pressure](/foods-that-lower-blood-pressure/) covers the wider picture.
+The BHF describes the [DASH diet](/dash-diet-uk-high-blood-pressure/) as a high-potassium diet. Our guide to [foods that can help lower blood pressure](/foods-that-lower-blood-pressure/) covers the wider picture.
 
 ## Should I take potassium supplements?
 
@@ -85,7 +85,7 @@ The NHS adds that older people should not take potassium supplements unless advi
 
 Some people need to limit potassium rather than add more. The BHF says that if you have heart failure or kidney disease, you may have to limit your potassium intake.
 
-The BHF also says some heart and blood pressure medicines can raise potassium levels. It names:
+The BHF also says some heart medicines can raise potassium levels. It names:
 
 - ACE inhibitors
 - angiotensin-II receptor blockers (ARBs)
@@ -99,8 +99,6 @@ The BHF says severe high potassium (hyperkalaemia) is a medical emergency. Signs
 ## What about low-sodium salt substitutes?
 
 Low-sodium salt alternatives replace some of the sodium with potassium. Blood Pressure UK says to use them instead of salt, not as a way to get more potassium. If you have kidney problems or diabetes, it says to check with your doctor or nurse before using them.
-
-The simplest swap is to flavour food with herbs, spices, garlic or lemon and cut back on added salt.
 
 ## How can I check what's in my meals?
 
