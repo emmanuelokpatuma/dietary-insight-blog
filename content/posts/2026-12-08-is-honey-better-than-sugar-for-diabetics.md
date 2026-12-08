@@ -72,7 +72,7 @@ The last row matters. The NHS says sugar found naturally in milk, fruit and vege
 The NHS suggests small, gradual changes rather than cutting everything at once:
 
 1. **Tea and coffee.** If you take sugar in tea or coffee, reduce the amount gradually until you can cut it out. You could try swapping to sweeteners or trying herbal teas.
-2. **Breakfast.** Use a little less of your usual spreads, such as jam, marmalade, honey or chocolate spread. If you add sugar to cereal, try adding less.
+2. **Breakfast.** Use a little less of your usual spreads, such as jam, marmalade, honey or chocolate. If you add sugar to cereal, try adding less.
 3. **Cereals.** Switch to lower-sugar cereals or those with no added sugar. You could mix a sugary cereal with a plain one in the same bowl.
 4. **Fruit.** Choose fresh fruit, or tinned fruit in juice rather than syrup.
 
