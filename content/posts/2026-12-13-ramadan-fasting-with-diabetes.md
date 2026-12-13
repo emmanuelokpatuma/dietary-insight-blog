@@ -23,7 +23,7 @@ sources:
 ---
 **Can you fast during Ramadan with diabetes?** Some people can, but only after talking it through with their diabetes team, says Diabetes UK. If you do fast, the key food tips are simple: don't skip suhoor, choose slow-release starchy foods, break your fast gently with water and a small amount of dates, and stop fasting straight away if your blood sugar goes too low or too high.
 
-Ramadan is a special time, and many people with diabetes want to take part. Planning ahead, and knowing what to eat at each meal, can help you fast more comfortably and spot problems early.
+Ramadan is a special time, and many people with diabetes want to take part. Planning ahead, and knowing what to eat at each meal, makes fasting easier to manage.
 
 ## Who should talk to their diabetes team before Ramadan?
 
@@ -44,15 +44,15 @@ Suhoor, the meal before dawn, has to keep you going through the day. Diabetes UK
 Diabetes UK and the NHS both suggest slowly absorbed, high-fibre starchy foods. Good choices include:
 
 1. Porridge oats or a high-fibre cereal with unsweetened milk.
-2. Wholegrain bread or chapati.
+2. Wholegrain bread.
 3. Brown or wild rice, bulgur wheat or buckwheat.
 4. Lentils, chickpeas or beans for protein.
 5. Fruit and vegetables.
-6. A few nuts or a pot of plain yoghurt.
+6. A small portion of nuts.
 
 Diabetes UK says to watch your portion sizes, even with healthier starchy foods. For more ideas, see our [low GI foods list](/low-gi-foods-list-uk/) and our guide to [high-fibre foods](/high-fibre-foods-uk-list/).
 
-Drink plenty of fluid before the fast begins. Diabetes UK recommends sugar-free and decaffeinated drinks.
+Drink enough fluid before the fast begins. Diabetes UK recommends sugar-free and decaffeinated drinks.
 
 ## What should you eat at iftar?
 
