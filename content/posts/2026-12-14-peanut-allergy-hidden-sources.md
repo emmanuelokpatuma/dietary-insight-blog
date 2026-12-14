@@ -13,7 +13,7 @@ faq:
     a: "Not always. Allergy UK says around 30 to 40% of children with a peanut allergy are also allergic to at least one tree nut, so ask your allergy specialist which foods you need to avoid."
 sources:
   - title: "Allergy UK: Peanut allergy factsheet"
-    url: https://www.allergyuk.org/wp-content/uploads/2026/07/Peanut-Allergy-v3.pdf
+    url: https://www.allergyuk.org/resources/peanut-allergy-factsheet/
   - title: "Allergy UK incorporating Anaphylaxis UK: Peanuts and tree nuts factsheet"
     url: https://www.anaphylaxis.org.uk/wp-content/uploads/2026/07/Peanuts-and-tree-nuts-V12.pdf
   - title: "NHS: Anaphylaxis"
@@ -68,9 +68,9 @@ Anaphylaxis UK also points out that peanut shoots look similar to bean sprouts, 
 
 ## Is peanut oil a problem?
 
-Allergy UK explains that refined peanut oil has the protein (the allergen) removed, but that it is very difficult to be sure. It adds that some medicines, including Abidec infant vitamins, contain refined peanut oil and should be avoided.
+Allergy UK explains that refined peanut oil has the protein (the allergen) removed, but that it is very difficult to be sure. It also notes that some medicines, including Abidec infant vitamins, contain refined peanut oil.
 
-Advice on oils can vary from person to person. Ask your allergy specialist or GP what applies to you, and check the ingredients of medicines and supplements with your pharmacist.
+Ask your allergy specialist or GP what applies to you. If you or your child take any medicine or supplement, ask your pharmacist or GP whether it is suitable, rather than stopping or changing it on your own.
 
 ## How are peanuts shown on food labels?
 
