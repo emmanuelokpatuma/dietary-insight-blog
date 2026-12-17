@@ -52,7 +52,7 @@ It's also worth checking your real portion. Diabetes UK suggests weighing your u
 
 Diabetes UK says porridge oats or the instant variety are both fine. The BHF says rolled, jumbo and steel-cut oats have the same nutritional benefits, with the main differences being texture and cooking time. It adds that instant porridge is fine if you avoid flavoured or sweetened versions.
 
-The catch is flavoured and sweetened versions. Diabetes UK says to avoid porridge with added free sugars like honey and golden syrup, and the BHF says flavoured sachets, including apple and blueberry, generally contain added sugars.
+Diabetes UK says to avoid porridge with added free sugars like honey and golden syrup, and the BHF says flavoured sachets, including apple and blueberry, generally contain added sugars.
 
 Granola and some "oaty" cereals aren't the same as plain oats either. Diabetes UK's cereal comparison gave a crunchy oat granola a red label for sugar. Check the front-of-pack traffic lights and choose a cereal with as many greens as possible.
 
