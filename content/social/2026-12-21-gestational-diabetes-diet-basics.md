@@ -47,7 +47,7 @@ Gestational diabetes usually goes away after birth, but the NHS says women who'v
 
 The food basics are simple and worth knowing: regular meals, sensible carbohydrate portions, wholegrain and low GI starchy foods, and fewer sugary drinks. Diabetes UK also says pregnancy isn't the time for strict dieting, and that you should be referred to a dietitian.
 
-I built Dietary Insight because I live with diabetes and high blood pressure, and I know how much clear, practical food information helps. I've put together a UK guide to the basics, linked in the comments.
+I built Dietary Insight because I live with diabetes and high blood pressure, and clear, practical food information matters. The full UK guide to the basics is in the comments.
 
 🍎 App Store: https://apps.apple.com/app/dietary-insight-cam/id6814602853
 🤖 Google Play: https://play.google.com/store/apps/details?id=com.emergent.dietaryinsightcam.wtjahd
