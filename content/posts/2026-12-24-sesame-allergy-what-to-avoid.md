@@ -6,7 +6,7 @@ category: Food allergies
 date: 2026-12-24
 faq:
   - q: "Do children grow out of a sesame allergy?"
-    a: "Usually not. Allergy UK and Anaphylaxis UK say sesame allergy usually continues into adulthood, with around two in ten children outgrowing it, usually by about age six. It can also start for the first time in adulthood."
+    a: "Usually not. Anaphylaxis UK says sesame allergy usually continues into adulthood, and both it and Allergy UK say around two in ten children outgrow it, usually by about age six. It can also start for the first time in adulthood."
   - q: "Do I need to avoid sesame oil as well as the seeds?"
     a: "Allergy UK and Anaphylaxis UK advise avoiding sesame oil as well as the seeds. They explain that it is usually unrefined, so it contains the proteins that trigger reactions."
   - q: "Does a sesame allergy mean I'm allergic to nuts or other seeds?"
@@ -29,7 +29,7 @@ Sesame is easy to miss because it hides in everyday foods and goes by several ot
 
 Allergy UK says sesame allergy seems to have become more common over the last 20 years, although nobody knows exactly how many people in the UK have it. Anaphylaxis UK adds that other seeds can cause reactions too, but sesame appears to be the most common.
 
-It also tends to last. Both charities say sesame allergy usually continues into adulthood, with around two in ten children outgrowing it, usually by about age six. It can also start for the first time in adulthood.
+It also tends to last. Anaphylaxis UK says sesame allergy usually continues into adulthood, and both charities say around two in ten children outgrow it, usually by about age six. It can also start for the first time in adulthood.
 
 ## What other names does sesame go by?
 
