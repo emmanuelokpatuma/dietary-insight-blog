@@ -39,7 +39,7 @@ The NHS lists fruit as a less sugary dessert, whether fresh, frozen, dried or ti
 
 1. **Fresh or frozen berries with natural yoghurt.** Diabetes UK suggests natural yoghurt as a swap for double cream.
 2. **Baked apple with a few raisins.** The NHS gives this as an example of using dried fruit in a healthy dessert. It suggests eating dried fruit with meals rather than as a snack.
-3. **Tinned fruit in juice.** Peaches, pears or pineapple in juice, drained, with a spoonful of yoghurt.
+3. **Tinned fruit in juice.** Peaches, pears or pineapple in juice, with a spoonful of yoghurt.
 4. **A clementine or two.** Diabetes UK calls clementines a naturally sweet, refreshing alternative to traditional puddings.
 5. **Home-made puddings with less sugar.** The NHS says reducing the sugar in recipes works for most things, except jam, meringues and ice cream.
 
@@ -47,7 +47,7 @@ For more on fruit portions, see [what fruit can diabetics eat](/what-fruit-can-d
 
 ## How do I spot a low sugar dessert on the label?
 
-Check the "of which sugars" figure per 100g on the back of the pack. The NHS uses these levels:
+Check the sugars figure per 100g on the nutrition label. The NHS uses these levels:
 
 | Sugars per 100g | What it means |
 |---|---|
@@ -93,7 +93,7 @@ The NHS also suggests setting some ground rules, such as asking whether you need
 
 ## How can I enjoy pudding when eating out or at a party?
 
-Diabetes UK suggests sticking to one portion and thinking about what it's served with, such as cream or custard. When eating out, it suggests only ordering pudding after you've eaten your main meal. A piece of fruit is always an option too.
+Diabetes UK suggests sticking to one portion and thinking about what it's served with, such as cream. When eating out, it suggests only ordering pudding after you've eaten your main meal. A piece of fruit is always an option too.
 
 It's harder to judge sugar in a dessert without a label, like a slice of cake at a friend's house. Dietary Insight can help here: snap a photo and it estimates the sugar, salt and fat and suggests a lighter swap.
 

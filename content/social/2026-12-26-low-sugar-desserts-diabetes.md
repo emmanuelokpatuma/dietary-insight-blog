@@ -70,7 +70,7 @@ Diabetes UK says you don't need a completely sugar-free diet, and that it's almo
 
 The NHS lists fruit as the easiest less sugary dessert: fresh, frozen, dried or tinned, as long as tinned fruit is in juice rather than syrup. A baked apple with a few raisins, berries with natural yoghurt (Diabetes UK suggests it instead of double cream) or a couple of clementines all work.
 
-For shop-bought puddings, check "of which sugars" per 100g: 5g or less is low and more than 22.5g is high. Watch out for low-fat yoghurts, which the NHS says aren't necessarily low in sugar.
+For shop-bought puddings, check the sugars per 100g on the label: 5g or less is low and more than 22.5g is high. Watch out for low-fat yoghurts, which the NHS says aren't necessarily low in sugar.
 
 Sweeteners don't affect blood glucose, according to Diabetes UK. For baking, sucralose, acesulfame potassium and stevia-based sweeteners hold up to heat, while aspartame loses its sweetness. Diabetes UK doesn't recommend "diabetic" branded products, which can be as high in fat and calories as normal ones.
 
