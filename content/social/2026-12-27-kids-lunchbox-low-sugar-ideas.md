@@ -43,7 +43,7 @@ Not sure what's on your plate? Snap a photo with Dietary Insight to flag sugar, 
 #lunchboxideas #lowsugar #healthykids #packedlunch #schoollunch #healthyeatinguk #sugarswaps #dietaryinsight
 
 ## linkedin
-The NHS says children in the UK are having more than twice the recommended amount of sugar, with half of it coming from snacks and sugary drinks.
+The NHS says children are having more than twice the recommended amount of sugar, with half of it coming from snacks and sugary drinks.
 
 The lunchbox is one of the easiest places to change that. A cereal bar can carry 12g of sugar and a sugary yoghurt up to 24g, against a daily maximum of 19g for a 4 to 6-year-old. Simple swaps, like fruit bread instead of biscuits and water instead of juice drinks, make a real difference.
 
@@ -70,6 +70,6 @@ Swaps the NHS suggests: fruit, fruit bread or a fruited teacake instead of cerea
 
 Dried fruit is better than processed fruit bars, but the NHS says to keep it to mealtimes because it can harm teeth. Juice is best limited to 150ml a day with a meal.
 
-Whole fruit, vegetables, plain milk and plain yoghurt don't need cutting back. Letting children help pack their own lunch can make them more likely to eat it.
+Whole fruit, vegetables, plain milk and plain yoghurt don't need cutting back. The NHS also suggests letting children help make and choose their own lunch.
 
 I wrote a longer guide with the sources here: https://blog.simplerlivez.com/kids-lunchbox-low-sugar-ideas/?utm_source=reddit&utm_medium=community
