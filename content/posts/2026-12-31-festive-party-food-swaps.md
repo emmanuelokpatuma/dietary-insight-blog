@@ -10,7 +10,7 @@ faq:
   - q: "How much cheese is a sensible portion on a party cheese board?"
     a: "The BHF suggests around 30g of cheese per person, which is about the size of a matchbox, and no more than 2 or 3 different cheeses on the board."
   - q: "What mixers are lower in sugar for party drinks?"
-    a: "Diabetes UK suggests choosing mixers with less than 2.5g of sugar per 100ml, and alternating alcoholic drinks with water or sugar-free drinks."
+    a: "Diabetes UK suggests choosing mixers with less than 2.5g of sugar per 100ml. The British Heart Foundation also suggests alternating alcoholic drinks with water or sugar-free drinks."
 sources:
   - title: "British Heart Foundation: How to enjoy Christmas food, drink and socialising without harming your heart"
     url: https://www.bhf.org.uk/informationsupport/heart-matters-magazine/nutrition/festive-swaps
