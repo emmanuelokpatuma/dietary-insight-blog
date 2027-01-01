@@ -1,5 +1,5 @@
 ## facebook
-Heading to a New Year party? The British Heart Foundation says sausages wrapped in bacon are usually high in salt.
+Party season still going? The British Heart Foundation says sausages wrapped in bacon are usually high in salt.
 
 A few easy swaps: chicken, turkey, boiled eggs or hummus instead of pigs in blankets. Unsalted nuts instead of salted. Veg sticks and hummus instead of cheesy snacks.
 
@@ -15,7 +15,7 @@ See what's on your plate with Dietary Insight Cam:
 #partyfood #healthyswaps #newyearseve
 
 ## threads
-Party tonight? The BHF says pigs in blankets are usually high in salt. Try chicken, turkey, boiled eggs or hummus instead, and unsalted nuts over salted. https://blog.simplerlivez.com/festive-party-food-swaps/?utm_source=threads&utm_medium=social
+Another party coming up? The BHF says pigs in blankets are usually high in salt. Try chicken, turkey, boiled eggs or hummus instead, and unsalted nuts over salted. https://blog.simplerlivez.com/festive-party-food-swaps/?utm_source=threads&utm_medium=social
 
 🍎 https://apps.apple.com/app/dietary-insight-cam/id6814602853
 🤖 https://play.google.com/store/apps/details?id=com.emergent.dietaryinsightcam.wtjahd
@@ -28,7 +28,7 @@ https://blog.simplerlivez.com/festive-party-food-swaps/?utm_source=x&utm_medium=
 #partyfood
 
 ## instagram
-Heading to a New Year party? The British Heart Foundation says sausages wrapped in bacon are usually high in salt.
+Party season still going? The British Heart Foundation says sausages wrapped in bacon are usually high in salt.
 
 A few easy swaps: chicken, turkey, boiled eggs or hummus instead of pigs in blankets. Unsalted nuts instead of salted. Veg sticks and hummus instead of cheesy snacks.
 
